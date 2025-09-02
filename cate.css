@@ -1,0 +1,374 @@
+body{
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif,
+        "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji" !important;
+}
+.row.head {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bg-colour {
+    box-shadow: 0 0.125rem 0.25rem rgb(0 0 0 / 15%);
+}
+
+.brand-name {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e8e8e8;
+    height: 50px;
+}
+
+.brand-name i {
+    padding-right: 21px;
+    font-size: 18px;
+    color: #343a40;
+}
+
+.brand-name h4 {
+    font-size: 13px;
+    color: #333333;
+
+
+}
+
+.navs ul li+li a {
+    color: #333333;
+    font-weight: 500;
+    font-size: small;
+}
+
+ul.nav .active {
+    color: #2ba0f6;
+   
+    font-weight: 500;
+    font-size: small;
+}
+
+.navs ul li:nth-child(4) i {
+    padding-left: 5px;
+    font-weight: 600;
+}
+
+.track {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.track h4 {
+    font-size: 14px;
+    color: #333333;
+   
+    font-weight: 500;
+    padding-left: 126px;
+}
+
+.track i {
+    padding-right: 4px;
+    font-size: 18px;
+    color: #333333;
+}
+
+.sect-head {
+    background-color: #eaf5f8;
+}
+
+.sect-head hr {
+    margin-top: 0px;
+
+}
+
+.sec-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.sec-head h5 {
+    font-weight: 500;
+    font-size: 16px;
+    color: #333333;
+  
+}
+
+.sec-head span {
+    margin-top: 10px;
+  
+    font-weight: 400;
+}
+
+.sec-head i {
+    font-weight: 100;
+    font-size: 10px;
+    padding-left: 5px;
+}
+
+.img-text {
+    display: flex;
+    align-items: center;
+    padding-left: 25px;
+    background-color: #ffffff;
+    height: 100px;
+}
+
+.img-text img {
+    max-width: 70px;
+}
+
+.img-text p {
+    color: #333333;
+  
+    font-size: small;
+    padding-left: 15px;
+    padding-top: 12px;
+}
+
+.second-row {
+    margin-top: 28px;
+}
+
+.today {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.today h5 {
+    font-weight: 500;
+    font-size: 16px;
+    color: #333333;
+   
+}
+
+.arrow i {
+    font-size: 20px;
+    color: #333333;
+    font-weight: 500;
+    padding-top: 16px;
+}
+
+.arrow i+i {
+    padding-left: 3px;
+}
+
+.today-deals {
+    background-color: #ffffff;
+    padding: 15px;
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+
+.today-deals img {
+    max-width: 100%;
+}
+
+.img-price {
+    position: relative;
+
+}
+
+.icons {
+    position: absolute;
+    top: 15px;
+    right: 0px;
+}
+
+.icons i {
+    border-radius: 12px;
+    color: #3b5459;
+    padding: 6px;
+    background: #d4d4d4;
+    display: none;
+}
+
+.img-price .btn {
+    position: absolute;
+    bottom: 4px;
+    left: 0px;
+    background-color: #42a4ed;
+    color: #fff;
+    border-radius: 16px;
+    display: none;
+}
+
+.img-price:hover .icons i {
+    display: block;
+
+}
+
+.img-price:hover .view {
+    display: block;
+}
+
+.icons i:hover {
+    padding: 8px;
+    background-color: #42a4ed;
+    color: #ffffff;
+    transition: 0.3s;
+}
+
+.price {
+    margin-top: 10px;
+    padding: 10px;
+
+}
+
+.checked {
+    color: orange;
+}
+
+.price-tag span {
+    font-size: 13px;
+}
+
+.price-tag .strike {
+    text-decoration: line-through;
+    font-size: 13px;
+}
+
+.price-tag h6 {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.price-tag p {
+    font-size: 13px;
+    font-weight: 600;
+    
+}
+
+.border-img {
+    box-shadow: 0 .125rem .25rem rgba(0, 0, 0, 19%)
+}
+
+.parent-foot {
+    background-color: #333333;
+
+}
+
+.mail i {
+    font-size: 75px;
+    color: #ffffff;
+}
+
+.mail-text {
+    margin-top: 18px;
+}
+
+.mail-text h4 {
+    color: #ffffff;
+    
+    font-size: 11px;
+}
+
+.mail-text h6 {
+    color: #ffffff;
+   
+    font-size: 10px;
+}
+
+.input-box {
+    margin-top: 10px;
+    position: relative;
+}
+
+.input-box .int {
+    padding: 20px;
+   
+}
+
+.input-box .subs {
+    position: absolute;
+    right: 7px;
+    bottom: 4px;
+    border-radius: 4px;
+    color: #fff;
+    background: #2785ff;
+
+}
+
+.input-box span {
+    font-size: 11px;
+}
+
+.parent-foot hr {
+    margin-top: 0px;
+}
+
+.mail-info {
+    margin-top: 30px;
+}
+
+.about h4 {
+    color: #ffffff;
+   
+    font-size: 15px;    
+}
+
+.about p {
+    color: #ffffff;
+    
+    font-size: 12px;
+    margin-top: 27px;
+}
+
+ul.social-link {
+    padding-left: 0px;
+}
+
+.social ul li {
+    list-style: none;
+    display: inline;
+    color: #ffffff;
+    padding: 6px;
+    border: 1px solid #6c6868;
+    border-radius: 13px;
+    font-size: 11px;
+}
+.social ul li + li{
+    margin-left: 10px;
+}
+.social{
+    margin-top: 18px;
+}
+.useful-links h4 {
+    color: #ffffff;
+    
+    font-size: 15px;    
+}
+.useful-links ul li{
+    list-style: none;
+    color: #ffffff;
+    
+    padding: 7px 7px 7px 0px;
+    font-size: 13px;
+
+}
+.useful-links .details{
+    padding-left: 0px;
+    margin-top: 18px;
+}
+
+.useful-links .textmute{
+    color: #989595;
+    font-size: 15px;
+    font-weight: 500;
+}
+.useful-links  span{
+    color: #989595;
+    padding-left: 7px;
+    font-weight: 500;
+}
+.useful-links .even{
+    padding-top: 0px;
+}
+.useful-links .foot-img{
+   margin-top: 18px;
+}
+.useful-links .mob{
+    padding-left: 7px;
+}
